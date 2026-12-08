@@ -1,5 +1,24 @@
 # Changelog
 
+## [2.0.0](https://github.com/NiverEngineering/is-release-commit-action/compare/v1.5.1...v2.0.0) (2026-12-08)
+
+
+### ⚠ BREAKING CHANGES
+
+* The action now requires the Node.js 24 runtime. Self-hosted runners must be on a runner version that supports node24. Consumers should move from `@v1` to `@v2`; `@v1` stays on v1.5.1.
+
+### 🚀 Features
+
+* Run action on Node.js 24 runtime ([#112](https://github.com/NiverEngineering/is-release-commit-action/issues/112)) ([954fa6f](https://github.com/NiverEngineering/is-release-commit-action/commit/954fa6fa74beec1a4fe18ae95a0058db7e7385a0))
+
+
+### 📦 Build System & Dependencies
+
+* **deps-dev:** Bump @commitlint/cli from 19.6.1 to 21.3.0 ([#103](https://github.com/NiverEngineering/is-release-commit-action/issues/103)) ([05bf2b1](https://github.com/NiverEngineering/is-release-commit-action/commit/05bf2b15734597a44a16b11b9b7bad68ab74b04d))
+* **deps-dev:** Bump @commitlint/config-conventional ([#101](https://github.com/NiverEngineering/is-release-commit-action/issues/101)) ([1558209](https://github.com/NiverEngineering/is-release-commit-action/commit/155820929c34fc911cfeed905ee28fcfc159a34e))
+* **deps-dev:** Bump @typescript-eslint/parser from 8.22.0 to 8.74.0 ([#106](https://github.com/NiverEngineering/is-release-commit-action/issues/106)) ([a37e63c](https://github.com/NiverEngineering/is-release-commit-action/commit/a37e63c3312679b69812fec92999a978a7fdcb29))
+* **deps-dev:** Bump pretty-quick from 4.0.0 to 4.2.2 ([#83](https://github.com/NiverEngineering/is-release-commit-action/issues/83)) ([14c6028](https://github.com/NiverEngineering/is-release-commit-action/commit/14c60289fc5db0d74b1451b5855109d6e23f576c))
+
 ## [1.5.1](https://github.com/NiverEngineering/is-release-commit-action/compare/v1.5.0...v1.5.1) (2026-05-13)
 
 
