@@ -58,7 +58,7 @@ The short SHA of the current commit, i.e. `"d09e6f6"`
 <!-- x-release-please-start-major -->
 
 ```yaml
-- uses: NiverEngineering/is-release-commit-action@v1
+- uses: NiverEngineering/is-release-commit-action@v2
   id: is-release-commit
 ```
 

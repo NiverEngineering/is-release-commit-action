@@ -30,5 +30,5 @@ outputs:
   current-commit-sha:
     description: 'The short SHA of the current commit, i.e. "d09e6f6"'
 runs:
-  using: 'node20'
+  using: 'node24'
   main: 'dist/action.js'
