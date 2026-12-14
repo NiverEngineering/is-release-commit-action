@@ -22,7 +22,7 @@
   "description": "A GitHub action to check whether the commit which is currently built is a release commit.",
   "devDependencies": {
     "@actions/core": "1.11.1",
-    "@actions/github": "6.0.0",
+    "@actions/github": "9.1.1",
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "20.0.0",
     "@eslint/js": "9.19.0",
