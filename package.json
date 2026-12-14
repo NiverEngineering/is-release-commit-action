@@ -21,7 +21,7 @@
   "license": "ISC",
   "description": "A GitHub action to check whether the commit which is currently built is a release commit.",
   "devDependencies": {
-    "@actions/core": "1.11.1",
+    "@actions/core": "3.0.1",
     "@actions/github": "6.0.0",
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "20.0.0",
